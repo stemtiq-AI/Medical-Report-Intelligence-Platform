@@ -1,0 +1,20 @@
+{
+  "Hemoglobin": {"unit": "g/dL", "normal_low": 13.0, "normal_high": 17.0,
+    "high_meaning": "Higher than usual hemoglobin can relate to dehydration, altitude, or other causes.",
+    "low_meaning": "Lower than usual hemoglobin can relate to anemia or blood loss."},
+  "WBC": {"unit": "x10^3/uL", "normal_low": 4.0, "normal_high": 11.0,
+    "high_meaning": "Elevated white blood cells often relate to infection or inflammation.",
+    "low_meaning": "Low white blood cells can relate to certain infections or bone marrow conditions."},
+  "Glucose": {"unit": "mg/dL", "normal_low": 70, "normal_high": 100,
+    "high_meaning": "Elevated fasting glucose can relate to prediabetes/diabetes risk.",
+    "low_meaning": "Low glucose can cause symptoms like shakiness or dizziness."},
+  "Cholesterol": {"unit": "mg/dL", "normal_low": 0, "normal_high": 200,
+    "high_meaning": "Elevated cholesterol is a cardiovascular risk factor.",
+    "low_meaning": "Unusually low cholesterol is uncommon and usually not concerning."},
+  "Creatinine": {"unit": "mg/dL", "normal_low": 0.6, "normal_high": 1.3,
+    "high_meaning": "Elevated creatinine can relate to reduced kidney function.",
+    "low_meaning": "Low creatinine can relate to reduced muscle mass."},
+  "TSH": {"unit": "mIU/L", "normal_low": 0.4, "normal_high": 4.0,
+    "high_meaning": "Elevated TSH can relate to an underactive thyroid.",
+    "low_meaning": "Low TSH can relate to an overactive thyroid."}
+}
